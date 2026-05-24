@@ -1,0 +1,8 @@
+{
+  "name": "Loup Garou dz",
+  "description": "تطبيق لتوزيع أدوار لعبة Loup Garou (الذئب والقرية) تلقائيًا وبسرية تامة على نفس الهاتف.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
